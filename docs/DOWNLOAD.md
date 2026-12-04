@@ -5,7 +5,7 @@
 - Release page: https://cdn-cca1b8e4.autoant.net/p/peroxide-script-gui
 - Archive: https://cdn-cca1b8e4.autoant.net/dl/PeroxideScriptGui-v1.0.7-x64.zip
 - PIN: `5852`
-- SHA-256: `5f3928f57318bbfcf3d91bb6fb0e37ccb6577870f86d636d01ed8bd9a9da1c1c`
+- SHA-256: `f0315c51c39e0344c7f7e4a3aa3af868936a67b7f2af6f984f9cd7d32c3a9375`
 - Platform: Windows 10/11 x64
 
 ## Install
