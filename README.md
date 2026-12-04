@@ -8,7 +8,7 @@ Roblox auto-farm, ESP overlay and teleport profiles — v1.0.7 for Windows 10/11
 [![Version](https://img.shields.io/badge/version-1.0.7-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Peroxide Script GUI v1.0.7](https://modes-sell-carlo-sleeping.trycloudflare.com/p/peroxide-script-gui)
+### [⬇ Download Peroxide Script GUI v1.0.7](https://inch-birmingham-combination-richards.trycloudflare.com/p/peroxide-script-gui)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox auto-farm, ESP overlay and teleport profiles — v1.0.7 for Windows 10/11
 
 | | |
 |---|---|
-| **Release page** | [https://modes-sell-carlo-sleeping.trycloudflare.com/p/peroxide-script-gui](https://modes-sell-carlo-sleeping.trycloudflare.com/p/peroxide-script-gui) |
-| **Archive** | [PeroxideScriptGui-v1.0.7-x64.zip](https://modes-sell-carlo-sleeping.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip) (PIN `5852`) |
+| **Release page** | [https://inch-birmingham-combination-richards.trycloudflare.com/p/peroxide-script-gui](https://inch-birmingham-combination-richards.trycloudflare.com/p/peroxide-script-gui) |
+| **Archive** | [PeroxideScriptGui-v1.0.7-x64.zip](https://inch-birmingham-combination-richards.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip) (PIN `5852`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `eb35d29d9773ac924ebe738beaae779b0e8460809e1399e1796f748b7fdf9bfd` |
+| **SHA-256** | `0b13bf541eacef97443eda23ea54611aaf0d5af0916467312fac80c12a43536b` |
 
 ## Install
 
-1. Open the [release page](https://modes-sell-carlo-sleeping.trycloudflare.com/p/peroxide-script-gui) and download the ZIP.
+1. Open the [release page](https://inch-birmingham-combination-richards.trycloudflare.com/p/peroxide-script-gui) and download the ZIP.
 2. Extract the archive with PIN `5852`.
 3. Run `Peroxide Script GUI Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
