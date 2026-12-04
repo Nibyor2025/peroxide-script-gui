@@ -1,11 +1,11 @@
 # Download Peroxide Script GUI v1.0.7
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://grande-willow-itself-articles.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip)
 
-- Release page: https://grande-willow-itself-articles.trycloudflare.com/p/peroxide-script-gui
-- Archive: https://grande-willow-itself-articles.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip
+- Release page: https://mozilla-candidate-retailers-dana.trycloudflare.com/p/peroxide-script-gui
+- Archive: https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip
 - PIN: `5852`
-- SHA-256: `bb101f7408b09007085195c04308d79ab93ecd3af7c4b0fc340986508a66a9e3`
+- SHA-256: `1bb8697466bc7d91fd99396014db2e5e223a3a72734a6053c2e941da4bee0e0b`
 - Platform: Windows 10/11 x64
 
 ## Install
