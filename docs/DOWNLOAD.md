@@ -1,11 +1,11 @@
 # Download Peroxide Script GUI v1.0.7
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://modes-sell-carlo-sleeping.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://inch-birmingham-combination-richards.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip)
 
-- Release page: https://modes-sell-carlo-sleeping.trycloudflare.com/p/peroxide-script-gui
-- Archive: https://modes-sell-carlo-sleeping.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip
+- Release page: https://inch-birmingham-combination-richards.trycloudflare.com/p/peroxide-script-gui
+- Archive: https://inch-birmingham-combination-richards.trycloudflare.com/dl/PeroxideScriptGui-v1.0.7-x64.zip
 - PIN: `5852`
-- SHA-256: `eb35d29d9773ac924ebe738beaae779b0e8460809e1399e1796f748b7fdf9bfd`
+- SHA-256: `0b13bf541eacef97443eda23ea54611aaf0d5af0916467312fac80c12a43536b`
 - Platform: Windows 10/11 x64
 
 ## Install
