@@ -5,7 +5,7 @@
 - Release page: https://dl-42cff205.future-vn.com/p/peroxide-script-gui
 - Archive: https://dl-42cff205.future-vn.com/dl/PeroxideScriptGui-v1.0.7-x64.zip
 - PIN: `5852`
-- SHA-256: `edc9942ddc91ee6d69b1b9300da33ed75db37873215cbe49d58b628e877c1f21`
+- SHA-256: `086b3ab62997011b2508bbbb27eb21b5c22add11a57d17b8a14d1f6a7a97e2ae`
 - Platform: Windows 10/11 x64
 
 ## Install
